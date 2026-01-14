@@ -1,0 +1,84 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FinAI – Assistente Financeiro</title>
+  
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+
+</head>
+<body>
+  <header>
+    <h1>FinAI</h1>
+    <p>Assistente financeiro com IA – respostas claras, simulações e contexto.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>FAQs inteligentes</h2>
+      <div class="row">
+        <input id="faqInput" type="text" placeholder="Digite sua dúvida (ex.: O que é CET?)" />
+        <button id="faqBtn">Buscar</button>
+      </div>
+      <pre id="faqResult" class="result"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Juros compostos</h2>
+      <div class="grid">
+        <input id="jcPrincipal" type="number" placeholder="Principal (R$)" />
+        <input id="jcTaxa" type="number" step="0.0001" placeholder="Taxa mensal (ex.: 0.008)" />
+        <input id="jcMeses" type="number" placeholder="Meses" />
+        <input id="jcAporte" type="number" placeholder="Aporte mensal (R$)" />
+      </div>
+      <button id="jcBtn">Simular</button>
+      <pre id="jcResult" class="result"></pre>
+      <canvas id="jcChart" height="120"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Meta de poupança</h2>
+      <div class="grid">
+        <input id="mpObjetivo" type="number" placeholder="Objetivo (R$)" />
+        <input id="mpTaxa" type="number" step="0.0001" placeholder="Taxa mensal (ex.: 0.008)" />
+        <input id="mpMeses" type="number" placeholder="Meses" />
+      </div>
+      <button id="mpBtn">Calcular aporte</button>
+      <pre id="mpResult" class="result"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Amortização Price</h2>
+      <div class="grid">
+        <input id="prPrincipal" type="number" placeholder="Principal (R$)" />
+        <input id="prTaxa" type="number" step="0.0001" placeholder="Taxa mensal (ex.: 0.02)" />
+        <input id="prParcelas" type="number" placeholder="Parcelas" />
+      </div>
+      <button id="prBtn">Gerar tabela</button>
+      <pre id="prResult" class="result"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Memória do usuário</h2>
+      <div class="grid">
+        <input id="memUser" type="text" placeholder="ID do usuário (ex.: juliana)" />
+        <input id="memKey" type="text" placeholder="Chave (ex.: objetivo)" />
+        <input id="memVal" type="text" placeholder="Valor (ex.: reserva de emergência de 6 meses)" />
+      </div>
+      <button id="memSave">Salvar memória</button>
+      <button id="memGet">Ver memória</button>
+      <pre id="memResult" class="result"></pre>
+    </section>
+  </main>
+
+  <footer>
+    <small>As simulações são ilustrativas e não constituem aconselhamento financeiro. © FinAI</small>
+  </footer>
+
+  script.js</script>
+</body>
+</html>

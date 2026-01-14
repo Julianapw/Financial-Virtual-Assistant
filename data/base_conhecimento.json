@@ -1,0 +1,51 @@
+[
+  {
+    "title": "O que é CET?",
+    "content": "O Custo Efetivo Total (CET) é a taxa que corresponde à soma de todos os encargos e despesas incidentes nas operações de crédito."
+  },
+  {
+    "title": "Como funciona o Juros Compostos?",
+    "content": "Juros compostos são os juros de um capital aplicados aos juros de cada período. É o famoso juros sobre juros."
+  },
+  {
+    "title": "O que é Amortização Price?",
+    "content": "A Tabela Price usa prestações fixas do início ao fim do contrato, onde os juros diminuem e a amortização aumenta com o tempo."
+  },
+  {
+    "title": "O que é Reserva de Emergência?",
+    "content": "É um montante de dinheiro guardado para cobrir imprevistos. O ideal é que seja equivalente a 6 meses das suas despesas mensais, aplicado em algo com alta liquidez."
+  },
+  {
+    "title": "O que é a Taxa Selic?",
+    "content": "A Selic é a taxa básica de juros da economia brasileira. Ela influencia todas as outras taxas de juros do país, como as de empréstimos, financiamentos e aplicações financeiras."
+  },
+  {
+    "title": "O que é IPCA?",
+    "content": "O IPCA é o índice oficial de inflação no Brasil. Ele mede a variação de preços de um conjunto de produtos e serviços consumidos pelas famílias."
+  },
+  {
+    "title": "Renda Fixa vs Renda Variável",
+    "content": "Na Renda Fixa, você conhece as regras de rendimento antes de investir (Ex: Tesouro Direto, CDB). Na Renda Variável, o retorno é imprevisível e depende do mercado (Ex: Ações, Fundos Imobiliários)."
+  },
+  {
+    "title": "O que é o FGC?",
+    "content": "O Fundo Garantidor de Créditos protege o investidor em até R$ 250 mil por CPF e por instituição financeira, caso o banco quebre."
+  },
+  {
+    "title": "Diferença entre SAC e PRICE",
+    "content": "No sistema SAC as parcelas são decrescentes, pois a amortização é constante. Na tabela PRICE, as parcelas são fixas do início ao fim, mas o custo total de juros costuma ser maior."
+  },
+  {
+    "title": "O que é LCI e LCA?",
+    "content": "São Letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA). São investimentos de Renda Fixa isentos de Imposto de Renda para pessoas físicas e possuem garantia do FGC."
+  },
+
+  {
+    "title": "Como funciona o Cartão de Crédito?",
+    "content": "É uma forma de empréstimo de curto prazo. Se você não pagar o total da fatura até o vencimento, incidem juros rotativos, que estão entre os mais altos do mercado."
+  },
+  {
+    "title": "O que é Score de Crédito?",
+    "content": "É uma pontuação que vai de 0 a 1000 e indica para os bancos qual a sua probabilidade de pagar as contas em dia. Quanto maior o score, mais fácil conseguir crédito e taxas menores."
+  }
+]
